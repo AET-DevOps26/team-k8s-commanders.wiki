@@ -6,7 +6,7 @@
 |---|---|
 | **Date** | 20.05.2026 |
 | **Time** | 10:00 |
-| **Location** | online |
+| **Location** | online / https://meet.google.com/qzc-vpcn-ked?hs=224 |
 | **Facilitator** |  |
 | **Note-taker** | TODO |
 
