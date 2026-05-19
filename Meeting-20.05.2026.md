@@ -25,7 +25,7 @@
 
 | Team | Overall | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |---|---|---|---|---|
-| **[Student 1]** | 🟢/🟡/🔴 | None | None | None |
+| **Raj Vasani** | 🟡 | Implemented an auth-service(In review) | Too much workload atm | implement dockerization and more services |
 | **[Student 2]** | 🟢/🟡/🔴 | None | None | None |
 | **Tobias Klingenberg** | 🟢 | Scaffold API Structure, Dockerfile and Docker Compose, PR for first connection with LLM  | How do we organize the DBs | Potentially integrate JWT checks |
 
