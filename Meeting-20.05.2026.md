@@ -1,64 +1,37 @@
-# [TEAM NAME] Weekly Meeting - [YYYY.MM.DD]
+# K8s-Commanders Weekly Meeting - 20.05.2026
 
 ## 📋 General Info
 
 | Field | Details |
 |---|---|
-| **Date** | YYYY.MM.DD |
-| **Time** | HH:MM |
-| **Location** | online/hybrid/on-site |
-| **Facilitator** | [Tutor Name] |
+| **Date** | 20.05.2026 |
+| **Time** | 10:00 |
+| **Location** | online |
+| **Facilitator** |  |
 | **Note-taker** | TODO |
 
 ### Attendance
 
 | Name | Role/Ownership | Present ✅ / ❌ |
 |---|---|---|
-| [Student 1] | Client Owner - Example | - |
-| [Student 2] | Server Owner - Example | - |
-| [Student 3] | GenAI Lead - Example | - |
-| [Tutor Name] | Tutor | - |
-
----
-
-## 🎯 Meeting Goals
-
-What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
-
-- [ ] Intro Weekly Meetings
-- [ ] Status Updates
-- [ ] Next Steps
-- [ ] Questions
-- [ ] *(add any meeting-specific goals here)*
+| Florian Behrend | Client Owner | - |
+| Raj Vasani | Server Owner | - |
+| Tobias Klingenberg | GenAI Lead | - |
+| Aniruddh Zaveri | Tutor | - |
 
 ---
 
 ## 🚦 Status Updates
 
-A **traffic light system** so teammates get a quick understanding of each team's situation:
-
-- 🔴 **very bad** - big problem / need help urgently
-- 🟡 **not ideal** - some resolvable issues, might need help
-- 🟢 **all great** - no problems, ideal circumstances
-
-Each team fills in one row. Keep entries concise — bullet points are fine.
-
 | Team | Overall | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |---|---|---|---|---|
 | **[Student 1]** | 🟢/🟡/🔴 | None | None | None |
 | **[Student 2]** | 🟢/🟡/🔴 | None | None | None |
-| **[Student 3]** | 🟢/🟡/🔴 | None | None | None |
-
-> **How to fill this in:**
-> - **Overall**: pick one emoji (🔴 / 🟡 / 🟢) that summarizes your week
-> - **Progress**: what got *done*. Tasks not finished should be **noted explicitly with an estimate of how long they'll take** (e.g. *"~2 days left"*)
-> - **Challenges**: blockers, personal, team, or other issues that interfered with completion
-> - **Next Steps**: what your team will work on until the next meeting — you'll be held accountable for these
-
+| **Tobias Klingenberg** | 🟢 | Scaffold API Structure, Dockerfile and Docker Compose, PR for first connection with LLM  | How do we organize the DBs | Potentially integrate JWT checks |
 
 ## 🗒️ Notes
 
-Free-form notes, decisions, links, screenshots.
+- Maybe add a file upload and conversion to Notes feature later if time is there
 
 ---
 
