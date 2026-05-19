@@ -26,7 +26,7 @@
 | Team | Overall | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |---|---|---|---|---|
 | **Raj Vasani** | 🟡 | Implemented an auth-service(In review) | Too much workload atm | implement dockerization and more services |
-| **Florian Behrend** | 🟢 | None | None | None |
+| **Florian Behrend** | 🟢 | Dockerized client app (#44), expanded CareDesk landing page (#46), added Client CI workflow & ESLint config (#50) | None | Integrate frontend into project Dockerfile, connect auth service with client to build a user dashboard |
 | **Tobias Klingenberg** | 🟢 | Scaffold API Structure, Dockerfile and Docker Compose, PR for first connection with LLM  | How do we organize the DBs | Potentially integrate JWT checks |
 
 ## 🗒️ Notes
