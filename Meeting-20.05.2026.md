@@ -14,10 +14,10 @@
 
 | Name | Role/Ownership | Present ✅ / ❌ |
 |---|---|---|
-| Florian Behrend | Client Owner | - |
-| Raj Vasani | Server Owner | - |
-| Tobias Klingenberg | GenAI Lead | - |
-| Aniruddh Zaveri | Tutor | - |
+| Florian Behrend | Client Owner | ✅ |
+| Raj Vasani | Server Owner | ✅ |
+| Tobias Klingenberg | GenAI Lead | ✅ |
+| Aniruddh Zaveri | Tutor | ✅ |
 
 ---
 
