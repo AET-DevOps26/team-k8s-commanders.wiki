@@ -27,7 +27,7 @@
 |---|---|---|---|---|
 | **Raj Vasani** |  |  |  |  |
 | **Florian Behrend** |  |  | |  |
-| **Tobias Klingenberg** | 🟡 | Created PR with full Azure Deployment and prod docker compose, gh environment - Nginx config for docker deployment - Working on local ollama connection for seemless local compose | Dependency on other api services | First db init |
+| **Tobias Klingenberg** | 🟡 | Created PR with full Azure Deployment and prod docker compose, gh environment - Nginx config for docker deployment - Working on local ollama connection for seemless local compose | Dependency on other api services | First Vector db init, JWT auth as soon as API Gateway is merged |
 
 ## 🗒️ Notes
 
